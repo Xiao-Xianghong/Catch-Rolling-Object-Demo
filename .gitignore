@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.log
+*.partial
+/envs/
+/models
+/third_party/
+/assets/piper_girpper_D435/
