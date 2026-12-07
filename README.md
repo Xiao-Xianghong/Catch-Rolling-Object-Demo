@@ -3,6 +3,9 @@ A demo about catching a rolling object in time. Dynamic robotic tasks, time awar
 
 在 Isaac Sim 里用固定 RGB-D 相机观测滚动物体，让 PiPER 在桌边夹住并抬起它。场景有苹果、鸡蛋、药瓶和杯子。
 
+# Demo Video
+https://github.com/user-attachments/assets/973d55d8-bded-4894-88bc-5bba9d117428
+
 ## 安装
 
 需要 Linux、NVIDIA GPU、Isaac Sim 6.1 和 Python 3.10（含 `venv`）。在仓库目录执行以下命令，把 Isaac Sim 路径换成你的安装目录，也就是包含 `python.sh` 的目录。
