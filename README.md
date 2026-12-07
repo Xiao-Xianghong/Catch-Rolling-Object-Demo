@@ -33,6 +33,5 @@ A demo about catching a rolling object in time. Dynamic robotic tasks, time awar
 
 Grounding DINO Tiny 按物体名称做全图检测，SAM 2.1 Tiny 更新掩膜。策略用掩膜内的深度估计运动和宽度，在距桌边 2 cm 的拦截线前预测闭爪时机。PiPER 通过松灵 SDK 和仿真 CAN 桥接执行，物体的 PhysX 状态用于独立评测。
 
-开发环境使用 Isaac Sim 6.1.0-rc.26。当前布局验证过一轮 15°、底座高度差 −0.20 m 的苹果抓取。其余道具在这一布局的成功率和真机部署均待验证。
 
 PiPER USD 由 [AgileX agx_arm_sim](https://github.com/agilexrobotics/agx_arm_sim) 提供。道具取自 RoboClock 的 [Household B2 程序化场景](https://github.com/roboclockai/roboclock/blob/a6f49de91df59bfd51ddf803968d8dfaf1026a60/src/roboclock/envs/household/b2_x5/scene.py)，原始许可见 [RoboClock LICENSE](assets/roboclock/LICENSE)。
