@@ -4,7 +4,7 @@ A demo about catching a rolling object in time. Dynamic robotic tasks, time awar
 在 Isaac Sim 里用固定 RGB-D 相机观测滚动物体，让 PiPER 在桌边夹住并抬起它。场景有苹果、鸡蛋、药瓶和杯子。
 
 ## Demo Video
-https://github.com/user-attachments/assets/973d55d8-bded-4894-88bc-5bba9d117428
+<img width="640" height="360" alt="catch_object - Trim 00_00_00-00_00_30" src="https://github.com/user-attachments/assets/c0fd6717-093b-4b5d-8589-f6c59e8811e0" />
 
 ## 安装
 
